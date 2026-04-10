@@ -1,0 +1,1 @@
+//Map mức độ rủi ro sang màu hiển thị

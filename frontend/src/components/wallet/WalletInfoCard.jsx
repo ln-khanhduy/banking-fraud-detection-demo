@@ -1,0 +1,1 @@
+//Hiển thị số tài khoản, tên user, trạng thái ví

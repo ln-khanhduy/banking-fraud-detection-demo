@@ -1,0 +1,1 @@
+//Khai báo trạng thái giao dịch: success, blocked

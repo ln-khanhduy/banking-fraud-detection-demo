@@ -1,0 +1,1 @@
+//Chi tiết giao dịch bị fraud: score, reasons, metadata

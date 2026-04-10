@@ -1,0 +1,1 @@
+//Khai báo mức độ rủi ro: low, medium, high

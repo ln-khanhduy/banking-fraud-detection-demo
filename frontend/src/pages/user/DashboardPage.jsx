@@ -1,0 +1,1 @@
+//Hiển thị số dư, giao dịch gần đây, cảnh báo nếu có

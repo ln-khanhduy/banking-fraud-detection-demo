@@ -1,0 +1,1 @@
+// Loading spinner component, dùng chung cho toàn hệ thống

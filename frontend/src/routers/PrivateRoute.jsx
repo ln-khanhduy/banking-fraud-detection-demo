@@ -1,0 +1,1 @@
+//Chặn route nếu chưa đăng nhập
